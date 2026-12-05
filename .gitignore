@@ -1,0 +1,4 @@
+# ffmpeg is too large for GitHub (131 MB): download it separately into companion/
+companion/ffmpeg.exe
+# your music, copied in by the companion
+Music/

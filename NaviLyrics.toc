@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: NaviLyrics
+## Notes: Plays music from your PC (picked with NaviLyrics Companion) and shows the lyrics, highlighting the line being sung.
+## Author: you
+## Version: 2.0.0
+## SavedVariables: NaviLyricsDB
+
+Library.lua
+Core.lua
+UI.lua
+Settings.lua
+Minimap.lua
